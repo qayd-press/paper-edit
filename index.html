@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Edit — Short-form and long-form video editing</title>
+<link rel="canonical" href="https://qayd-press.github.io/paper-edit/">
+<meta name="description" content="Short-form and long-form video editing: reels, explainers, documentary style. Script, voice-over, burned-in captions, graphics and the full edit. Arabic and English. Fixed prices in USD, first cut in 3 days.">
+<meta property="og:title" content="Paper Edit — Short-form and long-form video editing">
+<meta property="og:description" content="Finished videos, ready to upload. Fixed USD prices, two free revisions.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0B0C'/%3E%3Cpath d='M7 24V8h3v16zM13 8h12v3H16v4h7v3h-7v6z' fill='%23E4572E'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0B0B0C;--ink-2:#111112;--paper:#F2EFE9;--muted:#98938A;
+    --line:rgba(242,239,233,.15);--line-strong:rgba(242,239,233,.28);--accent:#E4572E;
+    --sans:ui-sans-serif,system-ui,"Segoe UI",Tahoma,Arial,sans-serif;
+    --pad:clamp(20px,5vw,48px);--maxw:1180px;
+  }
+  html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  img,video{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+  header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,11,12,.92);backdrop-filter:blur(8px);z-index:10}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px;text-decoration:none}
+  .brand svg{width:26px;height:26px}
+  nav{display:flex;gap:18px;font-size:14px;color:var(--muted)}
+  nav a{text-decoration:none}
+  nav a:hover{color:var(--paper)}
+  .hero{padding:clamp(48px,9vw,104px) 0 40px;border-bottom:1px solid var(--line)}
+  .eyebrow{color:var(--accent);font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px}
+  h1{font-size:clamp(30px,5.4vw,58px);line-height:1.12;margin:0 0 18px;letter-spacing:-.5px}
+  .lead{font-size:clamp(16px,2vw,20px);color:#d9d4cb;max-width:44em;margin:0 0 26px}
+  .cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:6px}
+  .cta:hover{filter:brightness(1.06)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;color:var(--muted);font-size:14px}
+  .chips span{border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+  section{padding:clamp(40px,7vw,80px) 0;border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(22px,3.2vw,34px);margin:0 0 10px;letter-spacing:-.3px}
+  .sub{color:var(--muted);margin:0 0 30px;max-width:42em}
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{border:1px solid var(--line);border-radius:10px;padding:22px;background:var(--ink-2)}
+  .card h3{margin:0 0 8px;font-size:18px}
+  .card p{margin:0;color:#cfcabf;font-size:15px}
+  .card ul{margin:12px 0 0;padding-left:18px;color:#cfcabf;font-size:15px}
+  .card li{margin:5px 0}
+  .price{font-size:34px;font-weight:800;letter-spacing:-1px;margin:6px 0 2px}
+  .price small{font-size:15px;font-weight:600;color:var(--muted)}
+  .tag{display:inline-block;font-size:12px;color:var(--accent);border:1px solid rgba(228,87,46,.45);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+  .best{border-color:var(--accent)}
+  .feeline{font-size:12.5px;color:var(--muted);margin:12px 0 0}
+  .steps{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+  .step{border-top:1px solid var(--line-strong);padding-top:14px}
+  .step b{display:block;color:var(--accent);font-size:13px;letter-spacing:.16em;margin-bottom:6px}
+  .faq{display:grid;gap:14px;max-width:56em}
+  details{border:1px solid var(--line);border-radius:8px;padding:14px 18px;background:var(--ink-2)}
+  summary{cursor:pointer;font-weight:700}
+  details p{color:#cfcabf;margin:10px 0 0;font-size:15px}
+  .samples{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .sample{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--ink-2)}
+  .sample video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#0d0d0f}
+  .sample .txt{padding:16px}
+  .sample h3{margin:0 0 6px;font-size:16px}
+  .sample p{margin:0;color:var(--muted);font-size:14px}
+  .pay{border:1px solid var(--line);border-radius:10px;padding:18px 22px;background:var(--ink-2);margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+  .pay p{margin:0;font-size:15px;color:#cfcabf}
+  .pay a{background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:11px 22px;border-radius:6px;white-space:nowrap}
+  .order-form{display:grid;gap:14px;max-width:640px;margin-top:8px}
+  .field{display:grid;gap:6px}
+  .field label{font-size:14px;color:#cfcabf}
+  .field input,.field select,.field textarea{width:100%;box-sizing:border-box;background:#141416;color:var(--paper);border:1px solid var(--line-strong);border-radius:8px;padding:12px 14px;font:inherit;font-size:15px}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(228,87,46,.55);outline-offset:1px;border-color:var(--accent)}
+  .field textarea{resize:vertical;min-height:110px}
+  .order-form .cta{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start;padding:14px 30px}
+  .order-form .cta[disabled]{opacity:.6;cursor:progress}
+  .order-msg{margin:0;font-size:15px;min-height:1.4em}
+  .order-msg.ok{color:#7BD88F}
+  .order-msg.err{color:#FF8A73}
+  .form-note{margin:0;font-size:13px;color:var(--muted)}
+  footer{padding:34px 0;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  footer a{text-decoration:none;color:var(--muted)}
+  @media (max-width:640px){nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#0B0B0C"/><path d="M7 24V8h3v16zM13 8h12v3H16v4h7v3h-7v6z" fill="#E4572E"/></svg>
+      Paper Edit
+    </a>
+    <nav>
+      <a href="#packages">Prices</a>
+      <a href="#work">Samples</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#start">Contact</a>
+      <a href="https://qayd-press.github.io/paper-edit-ar/" lang="ar" dir="rtl">العربية</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="eyebrow">Video editing for creators and brands</p>
+    <h1>Reels and long-form videos,<br>delivered ready to upload.</h1>
+    <p class="lead">Short-form and long-form video editing: reels, explainers, documentary style. Send the idea or the script, and you get back a finished video: script, voice-over, burned-in captions, on-screen graphics, music and the full edit. Arabic and English, same style in both. Fixed prices in USD, first cut in 3 days.</p>
+    <a class="cta" href="#packages">See prices</a>
+    <div class="chips">
+      <span>3 reels from $15</span>
+      <span>First cut in 3 days</span>
+      <span>Two free revisions</span>
+      <span>All rights are yours</span>
+    </div>
+  </div>
+
+  <section id="what">
+    <div class="wrap">
+      <h2>What you get</h2>
+      <p class="sub">Every project arrives as an MP4 ready for upload, plus a separate .srt caption file.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Short-form reels</h3>
+          <p>30–60 seconds, 9:16. Hook in the first second, captions that read on a phone, cuts on the beat, no dead air.</p>
+        </div>
+        <div class="card">
+          <h3>Long-form edits</h3>
+          <p>10–15 minutes, 16:9. Tightened runtime, filler removed, colour and audio cleanup, titles and images where they earn their place.</p>
+        </div>
+        <div class="card">
+          <h3>Everything around the cut</h3>
+          <p>Script, voice-over, burned-in captions, graphics and music. You do not need a camera, a mic or a studio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages">
+    <div class="wrap">
+      <h2>Prices</h2>
+      <p class="sub">Founding prices for the first few clients. No subscription, no hourly billing. Prices are in USD, per project.</p>
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Start here</span>
+          <h3>3 reels</h3>
+          <div class="price">$15 <small>for three videos</small></div>
+          <p>First cut in 3 days</p>
+          <ul>
+            <li>3 reels, up to 60 seconds each</li>
+            <li>Script + voice-over</li>
+            <li>Burned-in captions + .srt file</li>
+            <li>Two revisions on each reel</li>
+          </ul>
+          <p class="feeline">Payment terms are confirmed in the written offer.</p>
+        </div>
+        <div class="card best">
+          <span class="tag">Most requested</span>
+          <h3>Long-form video</h3>
+          <div class="price">$60 <small>10–15 minutes</small></div>
+          <p>First cut in 5 days from the script</p>
+          <ul>
+            <li>Full 16:9 edit</li>
+            <li>Script + voice-over</li>
+            <li>Titles, images and graphics on screen</li>
+            <li>Two revisions included</li>
+          </ul>
+          <p class="feeline">Payment terms are confirmed in the written offer.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Ongoing</span>
+          <h3>Monthly volume</h3>
+          <div class="price">By quote</div>
+          <p>Same day reply with a flat monthly price</p>
+          <ul>
+            <li>Weekly reels on a posting schedule</li>
+            <li>Long-form on the same channel</li>
+            <li>One flat price for the month</li>
+            <li>Same revision policy</li>
+          </ul>
+          <p class="feeline">Send your monthly volume and get a fixed quote.</p>
+        </div>
+      </div>
+      <div class="pay">
+        <p>Prices are in USD. Payment terms are confirmed in writing before any work starts.</p>
+        <a href="#start">Request a quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Samples</h2>
+      <p class="sub">Finished pieces from recent projects, sound and graphics included. The first is an English story short; the three below are Arabic-language examples of the same style.</p>
+      <div class="samples">
+        <div class="sample">
+          <video src="reel-d.mp4" poster="reel-d.jpg" muted loop playsinline autoplay controls preload="metadata"></video>
+          <div class="txt">
+            <h3>English story short</h3>
+            <p>60 seconds · documentary style · English voice-over and captions</p>
+          </div>
+        </div>
+        <div class="sample">
+          <video src="reel-a.mp4" poster="reel-a.jpg" muted loop playsinline autoplay controls preload="metadata"></video>
+          <div class="txt">
+            <h3>Story reel</h3>
+            <p>60 seconds · history story · 9:16</p>
+          </div>
+        </div>
+        <div class="sample">
+          <video src="reel-b.mp4" poster="reel-b.jpg" muted loop playsinline autoplay controls preload="metadata"></video>
+          <div class="txt">
+            <h3>Motion graphics</h3>
+            <p>53 seconds · explainer · 9:16</p>
+          </div>
+        </div>
+        <div class="sample">
+          <video src="reel-c.mp4" poster="reel-c.jpg" muted loop playsinline autoplay controls preload="metadata"></video>
+          <div class="txt">
+            <h3>Character explainer</h3>
+            <p>51 seconds · stick-man animation · 9:16</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="sub">Four steps, no meetings needed.</p>
+      <div class="steps">
+        <div class="step"><b>01</b><p>Send the idea, the script or a link to your channel, and the package you want.</p></div>
+        <div class="step"><b>02</b><p>You get a delivery date and the price in writing before anything starts.</p></div>
+        <div class="step"><b>03</b><p>First cut in 3 days for reels, 5 days for long-form. You approve or ask for changes.</p></div>
+        <div class="step"><b>04</b><p>Two revision rounds, then the final MP4 and .srt land in your inbox.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details><summary>I do not have a script or any footage. Can I still order?</summary><p>Yes, that is the normal case here. Send the idea and the script, voice-over, graphics and edit are all produced for you, in Arabic or English.</p></details>
+        <details><summary>Whose voice is on the video?</summary><p>Arabic or English, generated and reviewed before delivery. You hear it and approve it before the final export.</p></details>
+        <details><summary>How long does delivery take?</summary><p>Reels: first cut in 3 days. Long-form: 5 days from the moment the script is approved.</p></details>
+        <details><summary>How do I pay?</summary><p>Payment terms are confirmed in the written offer before any work starts. Prices are in USD.</p></details>
+        <details><summary>Who owns the video?</summary><p>You do. All rights are yours, and your work is never used in the samples here without your written permission.</p></details>
+        <details><summary>What if I need a change after the two revisions?</summary><p>Small fixes are free. A new direction is quoted before it starts, so there are no surprises.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="wrap">
+      <h2>Start with the 3-reel package</h2>
+      <p class="sub">Send your channel, the idea you want to start with, and the package. You get a reply the same day with the delivery date.</p>
+      <form id="order-form" class="order-form" method="POST" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="92b1e20e-49ac-41a2-947b-e809ab8a57e3">
+        <input type="hidden" name="subject" value="New brief from the Cutline English page">
+        <input type="hidden" name="from_name" value="Cutline EN">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none!important">
+        <div class="field">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" type="text" required placeholder="Your name">
+        </div>
+        <div class="field">
+          <label for="f-contact">Email or Telegram</label>
+          <input id="f-contact" name="contact" type="text" required placeholder="name@mail.com or @username">
+        </div>
+        <div class="field">
+          <label for="f-type">Package</label>
+          <select id="f-type" name="package" required>
+            <option value="3 reels - $15">3 reels — $15</option>
+            <option value="Long-form 10-15 min - $60">Long-form 10–15 min — $60</option>
+            <option value="Monthly volume">Monthly volume (quote)</option>
+            <option value="Something else">Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-details">Details</label>
+          <textarea id="f-details" name="details" rows="5" required placeholder="Channel link, the idea, how many videos, and when you need them"></textarea>
+        </div>
+        <button class="cta" type="submit" id="order-btn">Send the brief</button>
+        <p id="order-msg" class="order-msg" role="status" aria-live="polite"></p>
+        <p class="form-note">Your details go to my inbox and are used to reply to this brief only.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;width:100%">
+    <span>© 2026 Paper Edit · Editing and production for YouTube channels</span>
+    <span><a href="https://qayd-press.github.io/paper-edit-ar/" lang="ar" dir="rtl">النسخة العربية</a></span>
+  </div>
+</footer>
+<script>
+(function(){
+  var f=document.getElementById('order-form');
+  if(!f) return;
+  var b=document.getElementById('order-btn'), m=document.getElementById('order-msg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(b.disabled) return;
+    b.disabled=true; var t=b.textContent; b.textContent='Sending...';
+    m.textContent=''; m.className='order-msg';
+    fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){return r.json();})
+      .then(function(j){
+        if(j && j.success){
+          m.textContent='Sent. You will get a reply today.';
+          m.className='order-msg ok';
+          f.reset();
+        } else { throw new Error((j&&j.message)||'failed'); }
+      })
+      .catch(function(){
+        m.textContent='Sending failed. Please try again in a moment.';
+        m.className='order-msg err';
+      })
+      .then(function(){ b.disabled=false; b.textContent=t; });
+  });
+})();
+</script>
+<script data-goatcounter="https://cutline-en.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
